@@ -1,0 +1,15 @@
+{
+  "name": "ejercicios_practicos_java_script",
+  "version": "1.0.0",
+  "description": "Desarollo_Aplicaciones_Web_Tarea_Ejercicios_JS",
+  "main": "fernando_gradiz.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
